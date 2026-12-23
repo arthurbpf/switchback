@@ -1,0 +1,13 @@
+name = "Collective"
+filename = "collective-1.20.1-9.8.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/e0M1UDsY/versions/RGH35kCM/collective-1.20.1-9.8.jar"
+hash-format = "sha512"
+hash = "ac0f7e4907fd62cfed9d3fd0ac49acbe4e0ece713d830d65319c61e5f7b69c2b8fedf78b978b55bf02465e1f5c9e2e1e2250bfa920825ad2b7970d3b4e80cef4"
+
+[update]
+[update.modrinth]
+mod-id = "e0M1UDsY"
+version = "RGH35kCM"

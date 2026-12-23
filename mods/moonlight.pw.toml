@@ -1,0 +1,13 @@
+name = "Moonlight Lib"
+filename = "moonlight-1.20-2.16.40-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/twkfQtEc/versions/sMXZLkvQ/moonlight-1.20-2.16.40-fabric.jar"
+hash-format = "sha512"
+hash = "3f1fefaab4c846960be9c3bc7e928a91489e69220b62d4259e4946ad5ccfde2e3d9f4b91460eece701b80f1ed460a55cfdf952ccc48f0855c89e8b1b4921e4ae"
+
+[update]
+[update.modrinth]
+mod-id = "twkfQtEc"
+version = "sMXZLkvQ"
