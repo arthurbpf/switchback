@@ -1,12 +1,12 @@
-name = "Moonrail"
+name = "Switchback"
 author = "arthur"
-version = "2.0.0"
+version = "1.0.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "d037269d05961ff8bc4f12d7cfc2fb7ba9e13c24d4deff06ceed8123b587b00e"
+hash = "622fef62d052f846a0cb35dfafa802412f798b68de8261f9ff34ee13b11ef2fb"
 
 [versions]
 fabric = "0.20.1"
