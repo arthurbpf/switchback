@@ -1,0 +1,13 @@
+name = "Terralith"
+filename = "Terralith-v3.0.0+26.4-Fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8oi3bsk5/versions/yyBrw40Z/Terralith-v3.0.0%2B26.4-Fabric.jar"
+hash-format = "sha512"
+hash = "287b262164ebb2e98f21a2daa24ec5fe50340e11454ae19b900bce13c95e8ced3b79cc624959a5b58e49f92e1f7e211a729910efd7701cb55ba63b4e0a028753"
+
+[update]
+[update.modrinth]
+mod-id = "8oi3bsk5"
+version = "yyBrw40Z"

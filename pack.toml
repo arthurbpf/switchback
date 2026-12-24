@@ -1,13 +1,13 @@
 name = "Moonrail"
 author = "arthur"
-version = "1.1.0"
+version = "2.0.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "ea561910aaeb035fac1f373c79f62116df088efbc6132289ecdf5626172a3f87"
+hash = "d037269d05961ff8bc4f12d7cfc2fb7ba9e13c24d4deff06ceed8123b587b00e"
 
 [versions]
 fabric = "0.20.1"
-minecraft = "1.20.1"
+minecraft = "26.4.1"
