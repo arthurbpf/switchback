@@ -1,12 +1,12 @@
 name = "Switchback"
 author = "arthur"
-version = "1.0.1"
+version = "1.0.2"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "5744d0a58d6eb3c36d4b4a35e2c2384b5887e337d916b33582954b78cf5193c6"
+hash = "dc0e4e784a351854ee457e2dafb07c2df4a7d945544f44fab7e63d5be5c72e0a"
 
 [versions]
 fabric = "0.20.1"

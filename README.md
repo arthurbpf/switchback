@@ -6,9 +6,11 @@ Import the `.mrpack` from the [latest release](https://github.com/arthurbpf/swit
 
 The pack includes Iris and three shader choices: Complementary Reimagined for a detailed, vanilla-inspired look, Complementary Unbound for more dramatic lighting, and Mellow for a lighter, painterly look. Select one in **Options → Video Settings → Shader Packs**.
 
+Distant Horizons extends the view by rendering faraway terrain at lower detail. On multiplayer servers without Distant Horizons, it builds that view from terrain your client has already received as you explore.
+
 After editing the Packwiz source, refresh the index and export the pack:
 
 ```sh
 packwiz refresh
-packwiz modrinth export --output Switchback-1.0.1.mrpack
+packwiz modrinth export --output Switchback-1.0.2.mrpack
 ```

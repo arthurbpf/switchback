@@ -11,6 +11,11 @@ hash = "e523f45d44a494be8817fecf142d233751bec24093511ebf39cde47a048b7c91"
 metafile = true
 
 [[files]]
+file = "mods/distanthorizons.pw.toml"
+hash = "df8d193b939e55b6040ad0cb63c2c599e24d7d7dd2b4cf658ed95fe1e7dc4b3f"
+metafile = true
+
+[[files]]
 file = "mods/fabric-api.pw.toml"
 hash = "f996947547f69eeda36f88b4d670cade34651c875e1b1ca39ea92a5fddad487c"
 metafile = true
